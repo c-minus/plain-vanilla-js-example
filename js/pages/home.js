@@ -17,6 +17,8 @@ export function renderHome() {
         <li><strong>Parent → Child communication</strong> — passing data down via function args</li>
         <li><strong>Child → Parent communication</strong> — callbacks &amp; custom events</li>
         <li><strong>Component communication via shared state</strong> — counter value visible across pages</li>
+        <li><strong>Web Components</strong> — real Custom Elements with Shadow DOM (see Tasks page)</li>
+        <li><strong>Sibling components</strong> — two components on one page, sharing data in real time</li>
       </ul>
 
       <p>Current counter value (shared state): <strong id="home-counter">${count}</strong></p>

@@ -17,20 +17,13 @@ A fully functional SPA built with **zero frameworks** — just HTML, CSS (Pico),
 
 ## Run It
 
-Any static file server works. For example:
+Use the included SPA server (handles client-side routing):
 
 ```bash
-# Python
-python3 -m http.server 8080
-
-# Node (npx, no install)
-npx serve .
-
-# VS Code / Cursor
-# Just use the Live Server extension
+python3 server.py
 ```
 
-Then open http://localhost:8080.
+Then open http://localhost:8080. Direct URL navigation (e.g. `/users`) works correctly.
 
 ## File Structure
 

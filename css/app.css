@@ -3,13 +3,23 @@
 }
 
 #notification-bar {
-  padding: 0.5rem 1rem;
-  border-radius: var(--pico-border-radius);
+  position: fixed;
+  bottom: 1rem;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 0.6rem 1.5rem;
+  border-radius: 2rem;
   background: var(--pico-primary-background);
   color: var(--pico-primary-inverse);
   font-size: 0.875rem;
-  margin-bottom: 1rem;
-  transition: opacity 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  z-index: 1000;
+  animation: slideUp 0.3s ease;
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateX(-50%) translateY(1rem); }
+  to   { opacity: 1; transform: translateX(-50%) translateY(0); }
 }
 
 .user-card {
@@ -42,6 +52,32 @@
   font-size: 0.75rem;
   background: var(--pico-secondary-background);
   color: var(--pico-secondary-inverse);
+}
+
+.two-way-controls {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+.stress-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  max-height: 400px;
+  overflow-y: auto;
+  font-size: 0.85rem;
+}
+.stress-list li {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.2rem 0.4rem;
+  border-bottom: 1px solid #eee;
+}
+.stress-list li.done span {
+  text-decoration: line-through;
+  color: #999;
 }
 
 .fade-in {
