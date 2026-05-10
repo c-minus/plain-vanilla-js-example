@@ -1,0 +1,53 @@
+#notification-bar:empty {
+  display: none;
+}
+
+#notification-bar {
+  padding: 0.5rem 1rem;
+  border-radius: var(--pico-border-radius);
+  background: var(--pico-primary-background);
+  color: var(--pico-primary-inverse);
+  font-size: 0.875rem;
+  margin-bottom: 1rem;
+  transition: opacity 0.3s ease;
+}
+
+.user-card {
+  cursor: pointer;
+  transition: box-shadow 0.2s ease;
+}
+.user-card:hover {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
+
+.counter-display {
+  font-size: 4rem;
+  font-weight: bold;
+  text-align: center;
+  padding: 2rem 0;
+  font-variant-numeric: tabular-nums;
+}
+
+.counter-controls {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.badge {
+  display: inline-block;
+  padding: 0.15rem 0.5rem;
+  border-radius: 1rem;
+  font-size: 0.75rem;
+  background: var(--pico-secondary-background);
+  color: var(--pico-secondary-inverse);
+}
+
+.fade-in {
+  animation: fadeIn 0.3s ease;
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}

@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "name": "Alice Johnson",
+    "email": "alice@example.com",
+    "role": "Admin",
+    "bio": "Full-stack developer who loves hiking and open source. 10 years in the industry."
+  },
+  {
+    "id": 2,
+    "name": "Bob Smith",
+    "email": "bob@example.com",
+    "role": "Editor",
+    "bio": "Content strategist and part-time photographer. Obsessed with typography."
+  },
+  {
+    "id": 3,
+    "name": "Carol Williams",
+    "email": "carol@example.com",
+    "role": "Viewer",
+    "bio": "UX researcher passionate about accessibility and inclusive design."
+  },
+  {
+    "id": 4,
+    "name": "Dan Brown",
+    "email": "dan@example.com",
+    "role": "Editor",
+    "bio": "DevOps engineer. Automates everything. Believes tabs are superior to spaces."
+  },
+  {
+    "id": 5,
+    "name": "Eve Martinez",
+    "email": "eve@example.com",
+    "role": "Admin",
+    "bio": "Security specialist and CTF enthusiast. Runs the company bug bounty program."
+  }
+]

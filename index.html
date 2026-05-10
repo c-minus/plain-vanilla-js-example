@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Plain Vanilla JS</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <header class="container">
+    <nav>
+      <ul>
+        <li><strong>Vanilla JS App</strong></li>
+      </ul>
+      <ul>
+        <li><a href="/" data-route>Home</a></li>
+        <li><a href="/users" data-route>Users</a></li>
+        <li><a href="/counter" data-route>Counter</a></li>
+      </ul>
+    </nav>
+    <div id="notification-bar"></div>
+  </header>
+
+  <main class="container" id="app"></main>
+
+  <footer class="container">
+    <small>Built with zero frameworks — just HTML, CSS, and JavaScript.</small>
+  </footer>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
